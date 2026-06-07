@@ -1,0 +1,38 @@
+﻿{
+  "param_struct": [
+    {
+      "alg": "LBPSO",
+      "param": [80, 100, 2.2, 2.2, 0.2, 0.2, 4, 2, 0.9, 0.4, 6]
+    },
+    {
+      "alg": "MBFS_UMA",
+      "param": [1e-12]
+    },
+    {
+      "alg": "BGLR",
+      "param": [200, 0.01, 100]
+    },
+    {
+      "alg": "GDFS",
+      "param": [10, 1, 0.01, 0.1]
+    },
+    {
+      "alg": "SDAE",
+      "param": [0.00001, 0.001, 300, 100]
+    },
+    {
+      "alg": "RPGSO",
+      "param": [200, 1e-12]
+    },
+    {
+      "alg": "UDFS",
+      "param": [1, 1]
+    },
+    {
+      "alg": "PROP",
+      "param": -1
+    }
+  ],
+  "max_fea": 300,
+  "clus_iter": 50
+}
